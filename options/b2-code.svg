@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="24" fill="#FFF0F5"/>
+  <rect x="0" y="0" width="64" height="300" rx="24" fill="#FFDCE8"/><rect x="40" y="0" width="24" height="300" fill="#FFDCE8"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#E7A3BE" text-anchor="end">
+    <text x="48" y="64">1</text><text x="48" y="104">2</text><text x="48" y="144">3</text><text x="48" y="184">4</text><text x="48" y="224">5</text><text x="48" y="264">6</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26">
+    <text x="96" y="64"><tspan fill="#B05A8A">const</tspan><tspan fill="#5B2A45"> paula </tspan><tspan fill="#B05A8A">=</tspan><tspan fill="#5B2A45"> {</tspan></text>
+    <text x="136" y="104"><tspan fill="#8E6BD8">superpower</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'turning ideas into tools'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="136" y="144"><tspan fill="#8E6BD8">builds_with</tspan><tspan fill="#5B2A45">: [</tspan><tspan fill="#E0508A">'Claude'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'n8n'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Python'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Excel'</tspan><tspan fill="#5B2A45">],</tspan></text>
+    <text x="136" y="184"><tspan fill="#8E6BD8">code</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'written with AI, checked by me'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="136" y="224"><tspan fill="#8E6BD8">vibe</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'🌸 + ⚙️'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="96" y="264" fill="#5B2A45">}</text>
+  </g>
+  <g fill="#F7A8C4" opacity="0.8"><path d="M1090 40 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/><path d="M1130 230 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/></g>
+</svg>
