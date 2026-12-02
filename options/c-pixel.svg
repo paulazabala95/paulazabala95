@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F4B6CD" stroke-width="1"/></pattern>
+    <g id="heart" fill="#FF7EAA"><rect x="8" y="0" width="16" height="8"/><rect x="40" y="0" width="16" height="8"/><rect x="0" y="8" width="64" height="16"/><rect x="8" y="24" width="48" height="8"/><rect x="16" y="32" width="32" height="8"/><rect x="24" y="40" width="16" height="8"/></g>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="#FFE6EF"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" opacity="0.7"/>
+  <use href="#heart" x="90" y="70"/>
+  <use href="#heart" x="1040" y="180" transform="translate(1040 180) scale(0.6) translate(-1040 -180)"/>
+  <use href="#heart" x="1060" y="60" transform="translate(1060 60) scale(0.35) translate(-1060 -60)" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">
+    <text x="600" y="140" font-size="64" font-weight="800" fill="#7A2E52" letter-spacing="4">PAULA ZABALA</text>
+    <rect x="300" y="166" width="600" height="46" rx="6" fill="#FFFFFF" opacity="0.85"/>
+    <text x="600" y="198" font-size="24" fill="#B03A6E">&gt; building cute &amp; useful things_</text>
+    <text x="600" y="252" font-size="18" fill="#B56A8C" letter-spacing="3">AUTOMATIONS · AI · APPS</text>
+  </g>
+</svg>
