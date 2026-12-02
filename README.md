@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="const paula = { superpower: turning ideas into tools, builds_with: Claude, n8n, Python, code: written with AI, checked by me }" width="100%">
+<img src="assets/banner-code.svg" alt="const paula = { superpower: turning ideas into tools, builds_with: Claude, n8n, Python, code: written with AI, checked by me }" width="100%">
 
 **Automations that do the boring part, so people can do the human part.** 🌷
 
