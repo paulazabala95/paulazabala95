@@ -7,7 +7,7 @@
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26">
     <text x="96" y="64"><tspan fill="#B05A8A">const</tspan><tspan fill="#5B2A45"> paula </tspan><tspan fill="#B05A8A">=</tspan><tspan fill="#5B2A45"> {</tspan></text>
     <text x="136" y="104"><tspan fill="#8E6BD8">superpower</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'turning ideas into tools'</tspan><tspan fill="#5B2A45">,</tspan></text>
-    <text x="136" y="144"><tspan fill="#8E6BD8">builds_with</tspan><tspan fill="#5B2A45">: [</tspan><tspan fill="#E0508A">'Claude'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'n8n'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Python'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Excel'</tspan><tspan fill="#5B2A45">],</tspan></text>
+    <text x="136" y="144"><tspan fill="#8E6BD8">builds_with</tspan><tspan fill="#5B2A45">: [</tspan><tspan fill="#E0508A">'Claude'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'n8n'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Python'</tspan><tspan fill="#5B2A45">],</tspan></text>
     <text x="136" y="184"><tspan fill="#8E6BD8">code</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'written with AI, checked by me'</tspan><tspan fill="#5B2A45">,</tspan></text>
     <text x="136" y="224"><tspan fill="#8E6BD8">vibe</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'🌸 + ⚙️'</tspan><tspan fill="#5B2A45">,</tspan></text>
     <text x="96" y="264" fill="#5B2A45">}</text>
