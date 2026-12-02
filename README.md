@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hi, I'm Paula. I build small apps, models and automations to try out ideas." width="100%">
+<img src="assets/banner.svg" alt="const paula = { superpower: turning ideas into tools, builds_with: Claude, n8n, Python, code: written with AI, checked by me }" width="100%">
 
 **Automations that do the boring part, so people can do the human part.** 🌷
 
@@ -39,6 +39,7 @@ A plan for a book of SaaS renewals, plus an n8n workflow that drafts renewal ema
 
 ![n8n](https://img.shields.io/badge/n8n-FCE4EC?style=flat-square&logo=n8n&logoColor=7A2E52)
 ![AI](https://img.shields.io/badge/AI-FCE4EC?style=flat-square&logo=anthropic&logoColor=7A2E52)
+![Excel](https://img.shields.io/badge/Excel-FCE4EC?style=flat-square&logo=microsoftexcel&logoColor=7A2E52)
 
 </td>
 </tr>
@@ -54,6 +55,7 @@ A plan for a book of SaaS renewals, plus an n8n workflow that drafts renewal ema
 ![TypeScript](https://img.shields.io/badge/TypeScript-FFD1E1?style=for-the-badge&logo=typescript&logoColor=7A2E52)
 ![Python](https://img.shields.io/badge/Python-FFD1E1?style=for-the-badge&logo=python&logoColor=7A2E52)
 ![Salesforce](https://img.shields.io/badge/Salesforce-FFD1E1?style=for-the-badge&logo=salesforce&logoColor=7A2E52)
+![Excel](https://img.shields.io/badge/Excel-FFD1E1?style=for-the-badge&logo=microsoftexcel&logoColor=7A2E52)
 
 <img src="assets/divider.svg" width="100%" alt="">
 

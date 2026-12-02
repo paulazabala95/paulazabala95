@@ -1,20 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFE4EE"/>
-      <stop offset="0.55" stop-color="#FFD1E1"/>
-      <stop offset="1" stop-color="#F9C2D6"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
-  <circle cx="1080" cy="40" r="120" fill="#FFFFFF" opacity="0.35"/>
-  <circle cx="110" cy="290" r="90" fill="#FFFFFF" opacity="0.3"/>
-  <circle cx="980" cy="250" r="46" fill="#F7A8C4" opacity="0.45"/>
-  <g fill="#F48FB1" opacity="0.75">
-    <path d="M190 70 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z"/>
-    <path d="M1010 120 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/>
-    <path d="M880 60 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
+  <rect width="1200" height="300" rx="24" fill="#FFF0F5"/>
+  <rect x="0" y="0" width="64" height="300" rx="24" fill="#FFDCE8"/><rect x="40" y="0" width="24" height="300" fill="#FFDCE8"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#E7A3BE" text-anchor="end">
+    <text x="48" y="64">1</text><text x="48" y="104">2</text><text x="48" y="144">3</text><text x="48" y="184">4</text><text x="48" y="224">5</text><text x="48" y="264">6</text>
   </g>
-  <text x="600" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#7A2E52">Hi, I'm Paula 🌸</text>
-  <text x="600" y="205" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#9C4A70">I build small apps, models and automations to try out ideas</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26">
+    <text x="96" y="64"><tspan fill="#B05A8A">const</tspan><tspan fill="#5B2A45"> paula </tspan><tspan fill="#B05A8A">=</tspan><tspan fill="#5B2A45"> {</tspan></text>
+    <text x="136" y="104"><tspan fill="#8E6BD8">superpower</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'turning ideas into tools'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="136" y="144"><tspan fill="#8E6BD8">builds_with</tspan><tspan fill="#5B2A45">: [</tspan><tspan fill="#E0508A">'Claude'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'n8n'</tspan><tspan fill="#5B2A45">, </tspan><tspan fill="#E0508A">'Python'</tspan><tspan fill="#5B2A45">],</tspan></text>
+    <text x="136" y="184"><tspan fill="#8E6BD8">code</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'written with AI, checked by me'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="136" y="224"><tspan fill="#8E6BD8">vibe</tspan><tspan fill="#5B2A45">: </tspan><tspan fill="#E0508A">'🌸 + ⚙️'</tspan><tspan fill="#5B2A45">,</tspan></text>
+    <text x="96" y="264" fill="#5B2A45">}</text>
+  </g>
+  <g fill="#F7A8C4" opacity="0.8"><path d="M1090 40 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z"/><path d="M1130 230 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z"/></g>
 </svg>
